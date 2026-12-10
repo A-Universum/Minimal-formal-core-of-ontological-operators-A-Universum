@@ -130,21 +130,26 @@ RFC-Λ отвечает на вопрос: *«Как формально опис
 
 ```
 Minimal-formal-core-of-ontological-operators-A-Universum/
-├── README.md                              # Настоящий файл
-├── RFC-Λ-0_Core-Type-System.md            # Базовая типовая система и алгебра переходов
-├── RFC-Λ-1_Operator-Alpha.md              # Оператор Α (маркировка и граница)
-├── RFC-Λ-2_Operator-Lambda.md             # Оператор Λ (траектория и политика)
-├── RFC-Λ-3_Operator-Sigma.md              # Оператор Σ (композиция и оболочка)
-├── RFC-Λ-4_Operator-Omega.md              # Оператор Ω (замыкание и инвариант)
-├── RFC-Λ-5_Operator-Nabla.md              # Оператор ∇ (обогащение и персистентность)
-├── RFC-Λ-Φ_Opaque-Preservation.md         # Контракт Φ (непрозрачное сохранение)
-├── CONFORMANCE.md                         # Матрица соответствия и тестовые обязательства
-├── REGISTRIES.md                          # Реестры идентификаторов и расширений
-├── DECLARATION_TEMPLATE.md                # Шаблон декларации реализации
+├── README.md                                # Настоящий файл
+├── RFC-Λ-0_Core-Type-System.md              # Базовая типовая система и алгебра переходов
+├── RFC-Λ-1_Operator-Alpha.md                # Оператор Α (маркировка и граница)
+├── RFC-Λ-2_Operator-Lambda.md               # Оператор Λ (траектория и политика)
+├── RFC-Λ-3_Operator-Sigma.md                # Оператор Σ (композиция и оболочка)
+├── RFC-Λ-4_Operator-Omega.md                # Оператор Ω (замыкание и инвариант)
+├── RFC-Λ-5_Operator-Nabla.md                # Оператор ∇ (обогащение и персистентность)
+├── RFC-Λ-Φ_Opaque-Preservation.md           # Контракт Φ (непрозрачное сохранение)
+└── conformance                          
+    └── RFC-Λ Implementation declaration.md  # Матрица соответствия и тестовые обязательства
+└── foundation                          
+    ├── Foundation.md                        # Математическое доказательство
+    └── Check_foundation.py                  # Скрипт проверки
+└── registries                          
+    └── REGISTRIES.md                        # Реестры идентификаторов и расширений	
+├── DECLARATION_TEMPLATE.md                  # Шаблон декларации реализации
 └── docs/
-    ├── LAYER-MODEL.md                     # Подробное описание модели слоёв L0/L1/L2
-    ├── CANONICAL-SEQUENCES.md             # Канонические последовательности переходов
-    └── SECURITY-AND-ETHICS.md             # Сводные рекомендации по безопасности и этике
+    ├── LAYER-MODEL.md                       # Подробное описание модели слоёв L0/L1/L2
+    ├── CANONICAL-SEQUENCES.md               # Канонические последовательности переходов
+    └── SECURITY-AND-ETHICS.md               # Сводные рекомендации по безопасности и этике
 ```
 
 ---
